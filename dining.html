@@ -49,7 +49,7 @@
 
   <link
     rel="stylesheet"
-    href="style.css?v=3"
+    href="style.css?v=4"
   >
 
   <!-- Facebook and WhatsApp preview -->
@@ -490,20 +490,6 @@
       line-height: 1.8;
     }
 
-    .dining-footer {
-      display: flex;
-      justify-content: space-between;
-      gap: 30px;
-      padding: 35px 7%;
-      background: #061e18;
-      color: rgba(255, 255, 255, 0.72);
-    }
-
-    .dining-footer a {
-      color: #f1d28b;
-      text-decoration: none;
-    }
-
     @media (max-width: 850px) {
       .dining-nav {
         display: none;
@@ -539,9 +525,6 @@
         padding: 38px 24px;
       }
 
-      .dining-footer {
-        flex-direction: column;
-      }
     }
   </style>
 </head>
@@ -956,19 +939,44 @@
 
   </main>
 
-  <footer class="dining-footer">
-    <div>
-      © 2026 Tranquera House. Mesilau, Kundasang, Sabah.
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a class="footer-logo" href="index.html" aria-label="Tranquera House home">
+          <img src="images/favicon.png" alt="Tranquera House logo" width="156" height="156">
+        </a>
+        <div>
+          <p class="footer-eyebrow">Baba Nyonya Heritage Stay</p>
+          <p class="footer-name">Tranquera House</p>
+          <p class="footer-location">Mesilau, Kundasang, Sabah</p>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <p class="footer-heading">Explore</p>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="rooms.html">Rooms</a>
+          <a href="https://book.tranquerahouse.com">Book a Stay</a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <p class="footer-heading">Contact</p>
+        <div class="footer-contact">
+          <a href="tel:+60177270183">+60 17-727 0183</a>
+          <a href="mailto:reservations@tranquerahouse.com">reservations@tranquerahouse.com</a>
+          <a href="https://www.tranquerahouse.com" target="_blank" rel="noopener">www.tranquerahouse.com</a>
+        </div>
+      </div>
     </div>
 
-    <div>
-      <a href="index.html">Home</a>
-      &nbsp; • &nbsp;
-      <a href="rooms.html">Rooms</a>
-      &nbsp; • &nbsp;
-      <a href="https://book.tranquerahouse.com">
-        Book a Stay
-      </a>
+    <div class="footer-bottom">
+      <p>© 2026 Tranquera House. All Rights Reserved.</p>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/tranquerahouse" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/tranquerahouse" target="_blank" rel="noopener">Instagram</a>
+      </div>
     </div>
   </footer>
 
