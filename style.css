@@ -163,13 +163,14 @@ p {
 
 .header-book-button,
 .primary-button {
-  color: var(--white);
+  color: #0f3a2f;
   background: var(--gold);
 }
 
 .header-book-button:hover,
 .primary-button:hover {
-  background: #ab8033;
+  background: #d7b45a;
+  color: #0f3a2f;
   transform: translateY(-2px);
 }
 
@@ -235,11 +236,15 @@ p {
 
 .eyebrow {
   margin-bottom: 18px;
-  color: var(--gold);
+  color: var(--emerald);
   font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.23em;
   text-transform: uppercase;
+}
+
+.hero .eyebrow {
+  color: #f5e6b8;
 }
 
 .hero-description {
@@ -507,7 +512,7 @@ p {
 
 .footer-eyebrow,
 .footer-heading {
-  color: var(--gold);
+  color: #f5e6b8;
   font-size: 0.68rem;
   font-weight: 600;
   letter-spacing: 0.2em;
@@ -568,7 +573,7 @@ p {
   margin: 54px auto 0;
   padding-top: 22px;
   border-top: 1px solid rgba(255, 255, 255, 0.12);
-  color: rgba(255, 255, 255, 0.5);
+  color: #d5d1c9;
   font-size: 0.76rem;
   letter-spacing: 0.03em;
 }
@@ -755,7 +760,7 @@ p {
 .brand::after {
   content: "MESILAU · KUNDASANG · SABAH";
   margin-top: 7px;
-  color: var(--gold);
+  color: #f5e6b8;
   font-family: "Inter", sans-serif;
   font-size: 0.68rem;
   font-weight: 600;
@@ -937,7 +942,7 @@ h1 {
 }
 
 .reviews-section .eyebrow {
-    color: #d0a146;
+    color: #f5e6b8;
 }
 
 .reviews-grid {
@@ -957,7 +962,7 @@ h1 {
 
 .review-stars {
     margin-bottom: 20px;
-    color: #d0a146;
+    color: #f5e6b8;
     font-size: 1.55rem;
     letter-spacing: 0.08em;
 }
@@ -975,7 +980,7 @@ h1 {
 }
 
 .review-card span {
-    color: rgba(255, 255, 255, 0.65);
+    color: #f5f1e8;
     font-size: 0.9rem;
 }
 
@@ -1000,7 +1005,7 @@ h1 {
 }
 
    .reviews-rating {
-    color: #C9A44C;
+    color: #f5e6b8;
     font-size: 40px;
     letter-spacing: 6px;
     margin-bottom: 18px;
@@ -1053,7 +1058,7 @@ h1 {
 .gallery-section .section-heading span {
     display: block;
     margin-bottom: 14px;
-    color: #c9a44c;
+    color: #173f35;
     font-size: 0.85rem;
     font-weight: 700;
     letter-spacing: 4px;
@@ -1192,8 +1197,8 @@ h1 {
 }
 
 .chat-menu a:hover {
-    background: #C9A44C;
-    color: white;
+    background: #d7b45a;
+    color: #0f3a2f;
 }
 
 .whatsapp-direct {
@@ -1261,7 +1266,8 @@ h1 {
 }
 
 .book-btn:hover{
-    background:#C9A44C;
+    background:#d7b45a;
+    color:#0f3a2f;
 }
 /* Concierge Buttons */
 
@@ -1286,8 +1292,8 @@ h1 {
     background:#ffffff;
 }
 .menu-item.active{
-    background:#C9A44C;
-    color:white;
+    background:#d7b45a;
+    color:#0f3a2f;
 }
  .menu-item{
     display:flex;
@@ -1448,5 +1454,5 @@ h1 {
 }
 
 .footer-contact a:hover {
-    color: #C9A44C;
+    color: #f5e6b8;
 }
