@@ -208,7 +208,7 @@ p {
         rgba(9, 27, 22, 0.28),
         rgba(9, 27, 22, 0.45)
     ),
-    url("images/hero.jpg") center / cover no-repeat;
+    url("images/optimized/hero.jpg") center / cover no-repeat;
 }
 
 .hero-overlay {
@@ -782,7 +782,7 @@ p {
       rgba(9, 27, 22, 0.32),
       rgba(9, 27, 22, 0.48)
     ),
-    url("images/hero.jpg") center / cover no-repeat;
+    url("images/optimized/hero.jpg") center / cover no-repeat;
 }
 
 .hero-overlay {
